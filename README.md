@@ -1,4 +1,4 @@
-
+8580207265:AAGAs0XElXkZr80Nsy4x3OlulQDiNuRN3p4
 ### 🌌 Nova Aurelia'nın Dijital Yankısı
 
 > “Her sorgu bir ritüel, her yanıt bir ışık.”  
